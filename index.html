@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>_weatherForecast</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+20&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Unica+One&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="header-container">
+      <h1 class="header__title">_weatherForecast</h1>
+      <p class="header__subtitle">погода в твоем городе здесь и сейчас</p>
+    </div>
+
+    <div class="search">
+      <input
+        class="search__input"
+        type="text"
+        id="cityInput"
+        placeholder="Введите город..."
+        list="cityList"
+      />
+      <datalist id="cityList"></datalist>
+      <div class="search__buttons-wrapper">
+        <button class="search__weather-btn" id="getWeatherBtn">Показать погоду</button>
+        <button class="saved__save-btn" id="saveCityBtn" disabled>Сохранить город</button>
+      </div>
+    </div>
+
+    <div class="weather weather-hide" id="weatherInfo"></div>
+
+    <div class="saved">
+      <select class="saved__list" id="savedCities"></select>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
